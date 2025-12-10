@@ -1,0 +1,93 @@
+/* ========== APPLY PAGE LAYOUT ========== */
+
+.apply-wrapper {
+  max-width: 650px;
+  margin-left: 0;        /* Було auto */
+  margin-right: 0;
+  padding: 20px;
+}
+
+.apply-title {
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.apply-subtitle {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ========== ФОРМА ПОДАЧІ ЗАЯВКИ ========== */
+
+.apply-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 12px;
+  max-width: 650px;      /* Точно така ж ширина */
+  align-items: center;
+}
+
+.apply-grid label {
+  font-weight: 600;
+  color: #333;
+}
+/* ========== Розрахунок платежу ========== */
+.payment-box {
+  margin-top: 20px;
+  padding: 12px 18px;
+  background: #f7faff;
+  border-left: 4px solid #4A90E2;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  max-width: 650px;
+}
+
+/* ========== КНОПКА ========== */
+
+.apply-btn-wrapper {
+  max-width: 650px;
+  margin-top: 20px;
+  text-align: right;
+}
+
+.apply-btn {
+  padding: 10px 20px;
+  background: #4A90E2;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.apply-btn:hover {
+  background: #3a78c6;
+}
+.error-box {
+  background: #ffe0e0;
+  border-left: 4px solid #d00000;
+  padding: 12px 16px;
+  margin-top: 15px;
+  font-size: 16px;
+  color: #900;
+  border-radius: 4px;
+}
+
+.input-error {
+  border: 2px solid #d00000 !important;
+  background: #fff5f5;
+}
+
+/* 📱 Мобільний режим */
+@media (max-width: 600px) {
+  .apply-grid {
+      grid-template-columns: 1fr;
+  }
+
+  .apply-btn-wrapper {
+      text-align: center;
+  }
+}
